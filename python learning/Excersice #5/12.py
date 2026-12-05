@@ -11,7 +11,7 @@ class Product:
 
 class Cart:
     def __init__(self):
-        self.items = {} # product name -> [product, qty]
+        self.items = {} 
     def add(self, product, qty=1):
         if product.name in self.items:
             self.items[product.name][1] += qty
@@ -24,7 +24,7 @@ class Cart:
         amount = 0
         for product, qty in self.items.values():
             amount += product.price * qty
-        if amount > 5000: # 10% off on big orders
+        if amount > 5000: 
             amount = amount * 0.9
         return amount
     def show(self):
