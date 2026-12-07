@@ -1,14 +1,4 @@
 
-# title=[
-#     {"title": "Buy groceries", "done": False}
-#     {"title": "Call Ali", "done": False}
-#     {"title": "Finish Python assignment", "done": True}
-
-# ]
-
-
-
-
 tasks = []
 
 
