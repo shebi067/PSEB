@@ -1,3 +1,6 @@
+
+# Ex: Average of any number of marks
+
 def average(*marks):
     if not marks:
         return 0
