@@ -1,3 +1,5 @@
+
+#Q9: Shopping cart with discount
 cart = {}
 
 while True:

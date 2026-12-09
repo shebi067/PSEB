@@ -1,4 +1,4 @@
-
+# Q3:even and odd
 
 numbers = [12, 7, 9, 20, 33, 48, 51]
 result = {"even": 0, "odd": 0}

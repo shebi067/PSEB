@@ -1,6 +1,6 @@
 balance = 10000
 history = []
-
+# Q1:ATM
 while True:
     print("\n--- Simple ATM ---")
     print("1. Deposit")

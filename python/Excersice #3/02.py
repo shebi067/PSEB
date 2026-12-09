@@ -1,4 +1,4 @@
-
+# Q2;city.name
 
 
 cities = ["Lahore", "Multan", "Karachi", "Quetta", "Peshawar", "Bahawalpur"]

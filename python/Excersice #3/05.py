@@ -1,4 +1,4 @@
-
+#Q5: price
 price = [450,1200,300,980,75]
 
 highest = price[0]

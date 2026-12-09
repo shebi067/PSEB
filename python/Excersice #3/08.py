@@ -1,3 +1,5 @@
+# Q8: password
+
 while True:
     password = input("Enter a password: ")
 
