@@ -1,3 +1,6 @@
+
+# Ex: Who passed?
+
 def filter_passed(students, pass_mark=50):
     passed = []
     for name, marks in students.items():
