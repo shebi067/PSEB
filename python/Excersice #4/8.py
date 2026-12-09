@@ -1,3 +1,6 @@
+
+# Ex: Word counter
+
 def make_profile(**info):
     for key, value in info.items():
         print(f"{key}: {value}")
