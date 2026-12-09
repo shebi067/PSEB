@@ -1,4 +1,6 @@
 
+# Ex: Smallest and largest
+
 def min_max(numbers):
     if not numbers:
         return None, None
