@@ -1,4 +1,5 @@
 
+# Ex: word counter
 
 def count_words(sentence):
     counts = {}
