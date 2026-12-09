@@ -1,3 +1,7 @@
+
+
+# Ex: Grade from marks
+
 def grade(marks):
     if marks >= 80:
         return "A"
