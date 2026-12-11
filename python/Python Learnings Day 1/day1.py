@@ -1,5 +1,5 @@
 
-# Phase-1
+# Day-1
 
 naam = "Shahbaz"
 umar = 22
