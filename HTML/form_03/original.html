@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h2>STUDENT REGISTRATION FORM</h2>
+
+    <form action="Display.html" method="get">
+
+        <label for="first_name">FIRST NAME:</label>
+        <input type="text" id="first_name" name="first_name" maxlength="30" placeholder="Enter your first name"
+            required>
+        (max 30 characters a-z and A-Z)
+        <br><br>
+
+        <label for="last_name">LAST NAME:</label>
+        <input type="text" id="last_name" name="last_name" maxlength="30" placeholder="Enter your last name" required>
+        (max 30 characters a-z and A-Z)
+        <br><br>
+
+        <label for="dob">DATE OF BIRTH:</label>
+        <input type="date" id="dob" name="dob" required>
+        <br><br>
+
+        <label for="email">EMAIL ID:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+        <br><br>
+
+        <label for="mobile">MOBILE NUMBER:</label>
+        <input type="tel" id="mobile" name="mobile" maxlength="10" placeholder="03001234567" required>
+        (11 digit number)
+        <br><br>
+
+        <label>GENDER </label>
+        <label for="male">Male</label>
+        <input type="radio" id="male" name="gender" value="Male" required>
+        <label for="female">Female</label>
+        <input type="radio" id="female" name="gender" value="Female">
+        <br><br>
+
+        <label for="address">ADDRESS:</label><br>
+        <textarea id="address" name="address" rows="4" cols="32" placeholder="Enter yor Address"></textarea>
+        <br><br>
+
+        <label for="city">CITY:</label>
+        <input type="text" id="city" name="city" maxlength="30" placeholder="Enter your city">
+        (max 30 characters a-z and A-Z)
+        <br><br>
+
+        <label for="pin_code">PIN CODE:</label>
+        <input type="text" id="pin_code" name="pin_code" maxlength="6" pattern="[0-9]{6}"
+            placeholder="Enter your Pin code">
+        (6 digit number)
+        <br><br>
+
+        <label for="state">STATE:</label>
+        <input type="text" id="state" name="state" maxlength="30" placeholder="Enter your state">
+        (max 30 characters a-z and A-Z)
+        <br><br>
+
+        <label for="country">COUNTRY:</label>
+        <input type="text" id="country" name="country" placeholder="Enter your Country">
+        <br><br>
+
+        <label>HOBBIES:</label>
+        <label for="drawing">Drawing</label>
+        <input type="checkbox" id="drawing" name="hobbies" value="Drawing">
+        <label for="singing">Singing</label>
+        <input type="checkbox" id="singing" name="hobbies" value="Singing">
+        <label for="dancing">Dancing</label>
+        <input type="checkbox" id="dancing" name="hobbies" value="Dancing">
+        <label for="sketching">Sketching</label>
+        <input type="checkbox" id="sketching" name="hobbies" value="Sketching">
+        <br>
+        <label for="others">Others</label>
+        <input type="checkbox" id="others" name="hobbies" value="Others">
+        <input type="text" name="other_hobby" maxlength="30">
+        <br><br>
+
+        <label>QUALIFICATION</label>
+        <table>
+            <tr>
+                <th>Sl.No.</th>
+                <th>Examination</th>
+                <th>Board</th>
+                <th>Percentage</th>
+                <th>Year of Passing</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Class X</td>
+                <td><input type="text" name="class10_board" maxlength="10"></td>
+                <td><input type="text" name="class10_percentage"></td>
+                <td><input type="text" name="class10_year"></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Class XII</td>
+                <td><input type="text" name="class12_board" maxlength="10"></td>
+                <td><input type="text" name="class12_percentage"></td>
+                <td><input type="text" name="class12_year"></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Graduation</td>
+                <td><input type="text" name="grad_board" maxlength="10"></td>
+                <td><input type="text" name="grad_percentage"></td>
+                <td><input type="text" name="grad_year"></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Masters</td>
+                <td><input type="text" name="masters_board" maxlength="10"></td>
+                <td><input type="text" name="masters_percentage"></td>
+                <td><input type="text" name="masters_year"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td>(10 char max)</td>
+                <td>(upto 2 decimal)</td>
+                <td></td>
+            </tr>
+        </table>
+        <br>
+
+        <label>COURSES APPLIED FOR:</label>
+        <label for="bca">BCA</label>
+        <input type="radio" id="bca" name="course" value="BCA">
+        <label for="bcom">B.Com</label>
+        <input type="radio" id="bcom" name="course" value="B.Com">
+        <label for="bsc">B.Sc</label>
+        <input type="radio" id="bsc" name="course" value="B.Sc">
+        <label for="ba">B.A</label>
+        <input type="radio" id="ba" name="course" value="B.A">
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+
+</html>
