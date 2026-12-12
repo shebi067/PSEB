@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            margin: 20px;
+        }
+
+        .outer-box {
+            width: fit-content;
+            margin: 0 auto;
+            padding: 15px 30px 25px 30px;
+            border: 1px solid #333333;
+            background-color: #ffffff;
+        }
+
+        h2 {
+            text-align: center;
+            color: #6a5acd;
+            text-decoration: underline;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .form-table {
+            margin: 0 auto;
+            background-color: #6a5acd;
+            color: #ffffff;
+            padding: 15px 20px;
+            border: 2px solid #483d8b;
+            border-collapse: separate;
+            border-spacing: 10px;
+            font-size: 13px;
+        }
+
+        .form-table td {
+            vertical-align: top;
+            padding: 4px 5px;
+        }
+
+        .label-col {
+            width: 140px;
+            font-weight: bold;
+            padding-top: 6px;
+        }
+
+        .hint {
+            font-size: 12px;
+        }
+
+        .qual-table {
+            border-collapse: collapse;
+            color: #ffffff;
+            font-size: 12px;
+        }
+
+        .qual-table th,
+        .qual-table td {
+            padding: 3px 5px;
+            text-align: center;
+        }
+
+        .qual-table td.exam-name {
+            text-align: left;
+        }
+
+        .qual-table input {
+            width: 115px;
+        }
+
+        .buttons {
+            text-align: center;
+            padding-top: 10px;
+        }
+
+        .buttons input {
+            padding: 4px 12px;
+            margin: 0 3px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="outer-box">
+        <h2>STUDENT REGISTRATION FORM</h2>
+
+        <form action="Display.html" method="get">
+            <table class="form-table">
+                <tr>
+                    <td class="label-col"><label for="first_name">FIRST NAME</label></td>
+                    <td>
+                        <input type="text" id="first_name" name="first_name" maxlength="30"
+                            placeholder="Enter your first name" required>
+                        <span class="hint">(max 30 characters a-z and A-Z)</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="label-col"><label for="last_name">LAST NAME</label></td>
+                    <td>
+                        <input type="text" id="last_name" name="last_name" maxlength="30"
+                            placeholder="Enter your last name" required>
+                        <span class="hint">(max 30 characters a-z and A-Z)</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="label-col"><label for="dob">DATE OF BIRTH</label></td>
+                    <td><input type="date" id="dob" name="dob" required></td>
+                </tr>
+
+                <tr>
+                    <td class="label-col"><label for="email">EMAIL ID</label></td>
+                    <td><input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="label-col"><label for="mobile">MOBILE NUMBER</label></td>
+                    <td>
+                        <input type="tel" id="mobile" name="mobile" maxlength="10" placeholder="03001234567" required>
+                        <span class="hint">(11 digit number)</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="label-col">GENDER</td>
+                    <td>
+                        <label for="male">Male</label>
+                        <input type="radio" id="male" name="gender" value="Male" required>
+
+                        <label for="female">Female</label>
+                        <input type="radio" id="female" name="gender" value="Female">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="label-col"><label for="address">ADDRESS</label></td>
+                    <td><textarea id="address" name="address" rows="4" cols="32"
+                            placeholder="Enter yor Address"></textarea></td>
+                </tr>
+
+                <tr>
+                    <td class="label-col"><label for="city">CITY</label></td>
+                    <td>
+                        <input type="text" id="city" name="city" maxlength="30" placeholder="Enter your city">
+                        <span class="hint">(max 30 characters a-z and A-Z)</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="label-col"><label for="pin_code">PIN CODE</label></td>
+                    <td>
+                        <input type="text" id="pin_code" name="pin_code" maxlength="6"
+                            placeholder="Enter your Pin code">
+                        <span class="hint">(6 digit number)</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="label-col"><label for="state">STATE</label></td>
+                    <td>
+                        <input type="text" id="state" name="state" maxlength="30" placeholder="Enter your state">
+                        <span class="hint">(max 30 characters a-z and A-Z)</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="label-col"><label for="country">COUNTRY</label></td>
+                    <td><input type="text" id="country" name="country" placeholder="Enter your Country"></td>
+                </tr>
+
+                <tr>
+                    <td class="label-col">HOBBIES</td>
+                    <td>
+                        <label for="drawing">Drawing</label>
+                        <input type="checkbox" id="drawing" name="hobbies" value="Drawing">
+
+                        <label for="singing">Singing</label>
+                        <input type="checkbox" id="singing" name="hobbies" value="Singing">
+
+                        <label for="dancing">Dancing</label>
+                        <input type="checkbox" id="dancing" name="hobbies" value="Dancing">
+
+                        <label for="sketching">Sketching</label>
+                        <input type="checkbox" id="sketching" name="hobbies" value="Sketching">
+                        <br><br>
+                        <label for="others">Others</label>
+                        <input type="checkbox" id="others" name="hobbies" value="Others">
+                        <input type="text" name="other_hobby" maxlength="30">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="label-col">QUALIFICATION</td>
+                    <td>
+                        <table class="qual-table">
+                            <tr>
+                                <th>Sl.No.</th>
+                                <th>Examination</th>
+                                <th>Board</th>
+                                <th>Percentage</th>
+                                <th>Year of Passing</th>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td class="exam-name">Class X</td>
+                                <td><input type="text" name="class10_board" maxlength="10"></td>
+                                <td><input type="text" name="class10_percentage"></td>
+                                <td><input type="text" name="class10_year"></td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td class="exam-name">Class XII</td>
+                                <td><input type="text" name="class12_board" maxlength="10"></td>
+                                <td><input type="text" name="class12_percentage"></td>
+                                <td><input type="text" name="class12_year"></td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td class="exam-name">Graduation</td>
+                                <td><input type="text" name="grad_board" maxlength="10"></td>
+                                <td><input type="text" name="grad_percentage"></td>
+                                <td><input type="text" name="grad_year"></td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td class="exam-name">Masters</td>
+                                <td><input type="text" name="masters_board" maxlength="10"></td>
+                                <td><input type="text" name="masters_percentage"></td>
+                                <td><input type="text" name="masters_year"></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td>(10 char max)</td>
+                                <td>(upto 2 decimal)</td>
+                                <td></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="label-col">COURSES<br>APPLIED FOR</td>
+                    <td>
+                        <label for="bca">BCA</label>
+                        <input type="radio" id="bca" name="course" value="BCA">
+
+                        <label for="bcom">B.Com</label>
+                        <input type="radio" id="bcom" name="course" value="B.Com">
+
+                        <label for="bsc">B.Sc</label>
+                        <input type="radio" id="bsc" name="course" value="B.Sc">
+
+                        <label for="ba">B.A</label>
+                        <input type="radio" id="ba" name="course" value="B.A">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" class="buttons">
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+
+</body>
+
+</html>
