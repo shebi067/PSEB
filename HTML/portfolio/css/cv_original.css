@@ -1,0 +1,93 @@
+@font-face {
+    font-family: 'LimerickSerial';
+    src: url('./limerick-serial-regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+    background-color: #ffffff;
+    font-family: 'LimerickSerial', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.page-wrapper {
+    position: relative;
+    min-height: 100vh;
+    background: linear-gradient(to right, #f3ece4 35%, #ffffff 35%);
+}
+
+.profile-header {
+    background-color: #34363a;
+    color: #ffffff;
+    padding: 35px 60px 55px 60px;
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    clip-path: polygon(0 0,
+            100% 0,
+            100% 82%,
+            35% 82%,
+            15% 100%,
+            0 88%);
+}
+
+.profile-pic {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #eab338;
+    border: 3px solid #333;
+}
+
+.profile-info h1 {
+    text-align: center;
+    margin: 0;
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.profile-info p {
+    margin: 6px 0 0 0;
+    font-size: 16px;
+    color: #d1d3d6;
+}
+
+.content-container {
+    display: flex;
+    width: 100%;
+}
+
+.left-text-area {
+    width: 35%;
+    padding: 25px 40px;
+    box-sizing: border-box;
+    color: #333333;
+}
+
+.left-text-area h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.left-text-area hr {
+    border: none;
+    border-top: 2px solid #34363a;
+    margin-bottom: 15px;
+}
+
+.left-text-area p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.right-text-area {
+    width: 65%;
+    padding: 25px 50px;
+    box-sizing: border-box;
+}
