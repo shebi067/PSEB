@@ -2,6 +2,7 @@
     box-sizing: border-box;
 }
 
+
 :root {
     --primary: #8b2e1f;
     --accent: #d9822b;
@@ -168,4 +169,3 @@ footer a:hover {
         gap: 10px;
     }
 }
-
