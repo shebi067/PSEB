@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sadiq Tech Store - Product Detail</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">Sadiq Tech Store</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Product</a></li>
+                <li><a href="cart.html">Cart (3)</a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <div class="product-detail">
+                <img src="images/earbuds.jpg" alt="AeroBuds Pro Wireless Earbuds with charging case">
+                <div>
+                    <h1>AeroBuds Pro Wireless Earbuds</h1>
+                    <p><strong>Rs 4,499</strong> <del>Rs 5,999</del></p>
+                    <p>Active noise cancellation, Bluetooth 5.3, and 28-hour total battery backup with USB-C fast charging.</p>
+
+                    <form action="cart.html" method="get">
+                        <label for="color">Colour:</label>
+                        <select id="color" name="color">
+                            <option value="Black">Matte Black</option>
+                            <option value="White">Pearl White</option>
+                            <option value="Navy">Midnight Navy</option>
+                        </select>
+                        <br><br>
+                        <label for="qty">Quantity:</label>
+                        <input type="number" id="qty" name="qty" min="1" value="1">
+                        <br><br>
+                        <button type="submit" class="btn">Add to Cart</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Sadiq Tech Store, Bahawalpur. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
