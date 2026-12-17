@@ -10,6 +10,7 @@
     --radius: 8px;
 }
 
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -227,6 +228,7 @@ img {
 }
 
 @media (max-width: 768px) {
+
     .navbar,
     .product-detail {
         flex-direction: column;
