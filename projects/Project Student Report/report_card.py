@@ -2,6 +2,7 @@
 SUBJECTS = ("English", "Maths", "Computer")
 
 
+
 def get_marks(subject):
     while True:
         user_input = input(f"{subject} Marks: ") 
