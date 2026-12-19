@@ -1,0 +1,78 @@
+ body {
+     font-family: Arial, sans-serif;
+     background-color: #000000;
+     margin: 20px;
+ }
+
+ .outer-box {
+     width: fit-content;
+     margin: 0 auto;
+     padding: 15px 30px 25px 30px;
+     border: 1px solid #333333;
+     background-color: #ffffff;
+ }
+
+ h2 {
+     text-align: center;
+     color: #0a1262;
+     text-decoration: underline;
+     margin-top: 0;
+     margin-bottom: 15px;
+ }
+
+ .form-table {
+     margin: 0 auto;
+     background-color: #4c0b0b;
+     color: #ffffff;
+     padding: 15px 20px;
+     border: 2px solid #4c0b0b;
+     border-collapse: separate;
+     border-spacing: 10px;
+     font-size: 13px;
+ }
+
+ .form-table td {
+     vertical-align: top;
+     padding: 4px 5px;
+ }
+
+ .label-col {
+     width: 140px;
+     font-weight: bold;
+     padding-top: 6px;
+ }
+
+ .hint {
+     font-size: 12px;
+ }
+
+ .qual-table {
+     border-collapse: collapse;
+     color: #ffffff;
+     font-size: 12px;
+ }
+
+ .qual-table th,
+ .qual-table td {
+     padding: 3px 5px;
+     text-align: center;
+ }
+
+ .qual-table td.exam-name {
+     text-align: left;
+ }
+
+ .qual-table input {
+     width: 115px;
+ }
+
+ .buttons {
+     text-align: center;
+     padding-top: 10px;
+ }
+
+ .buttons input {
+     padding: 4px 12px;
+     margin: 0 3px;
+     cursor: pointer;
+ }
