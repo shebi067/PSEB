@@ -1,7 +1,6 @@
 
 tasks = []
 
-
 #  def (define)  make this variable useable in whole code 
 # Number from 1
 # People count from 1, even though the index starts at 0
