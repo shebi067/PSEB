@@ -1,0 +1,238 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sutlej Fishing Rentals | Bahawalpur River &amp; Cabin Trips</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Primary Navigation">
+            <a href="#hero" class="logo">
+                <span class="logo-badge" aria-hidden="true">SF</span>
+                <span>Sutlej Fishing Rentals</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#services">Rentals</a></li>
+                <li><a href="#pricing">Packages</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#location">Location</a></li>
+                <li><a href="{% url 'admin:index' %}" class="nav-admin-link">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-overlay">
+                <div class="container hero-content">
+                    <p class="hero-kicker">Sutlej River Bank &bull; Bahawalpur</p>
+                    <h1>Sutlej Fishing Rentals</h1>
+                    <p class="hero-tagline">Quiet river cabins, wooden rowboats, and ready-to-cast tackle for memorable fishing weekends in Bahawalpur.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-amber">Book Now</a>
+                        <a href="#services" class="btn btn-ghost">Explore Rentals</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-eyebrow">What We Rent</p>
+                    <h2>Fishing Gear, Boats &amp; River Stays</h2>
+                    <p>Well-maintained equipment inspected before every trip, ready for solo anglers and family groups.</p>
+                </div>
+
+                <div class="grid-layout services-grid">
+                    {% for service in services %}
+                    <article class="card service-card">
+                        <div class="card-media">
+                            <img src="{% static service.image %}" alt="{{ service.alt_text }}">
+                        </div>
+                        <div class="card-body">
+                            <div class="card-title-row">
+                                <h3>{{ service.title }}</h3>
+                                <span class="price-pill">Rs. {{ service.price }}</span>
+                            </div>
+                            <p>{{ service.description }}</p>
+                            <p class="card-unit">{{ service.unit }}</p>
+                        </div>
+                    </article>
+                    {% endfor %}
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="section section-alt">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-eyebrow">Trip Packages</p>
+                    <h2>Clear, All-In Rental Plans</h2>
+                    <p>Pick a half-day cast, a full weekend river cabin, or a guided family outing with gear included.</p>
+                </div>
+
+                <div class="grid-layout pricing-grid">
+                    {% for pkg in packages %}
+                    <article class="card pricing-card {% if pkg.is_popular %}pricing-featured{% endif %}">
+                        {% if pkg.is_popular %}
+                        <span class="popular-badge">Popular</span>
+                        {% endif %}
+                        <h3>{{ pkg.name }}</h3>
+                        <p class="pricing-sub">{{ pkg.subtitle }}</p>
+                        <p class="pricing-amount">Rs. {{ pkg.price }} <span>/ {{ pkg.duration }}</span></p>
+                        <ul class="pricing-features">
+                            {% for feat in pkg.feature_list %}
+                            <li>{{ feat }}</li>
+                            {% endfor %}
+                        </ul>
+                        <a href="#contact" class="btn {% if pkg.is_popular %}btn-amber{% else %}btn-forest{% endif %} btn-block">Reserve Package</a>
+                    </article>
+                    {% endfor %}
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-eyebrow">Angler Stories</p>
+                    <h2>Guest Reviews from Bahawalpur</h2>
+                    <p>Honest feedback from local anglers and families who spent their weekends by the water.</p>
+                </div>
+
+                <div class="grid-layout reviews-grid">
+                    {% for review in reviews %}
+                    <article class="card review-card">
+                        <p class="review-stars" aria-label="Rated {{ review.rating }} out of 5">{{ review.stars_display }} <span>{{ review.rating }}.0/5</span></p>
+                        <p class="review-comment">&ldquo;{{ review.comment }}&rdquo;</p>
+                        <div class="review-meta">
+                            <h3>{{ review.customer_name }}</h3>
+                            <p>{{ review.location }}</p>
+                        </div>
+                    </article>
+                    {% endfor %}
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-alt">
+            <div class="container contact-container">
+                <div class="section-heading">
+                    <p class="section-eyebrow">Reserve Your Spot</p>
+                    <h2>Book Equipment or a Cabin</h2>
+                    <p>Submit your preferred date and gear below. Your booking is saved straight to our dashboard and confirmed by phone.</p>
+                </div>
+
+                {% if messages %}
+                <div class="messages-wrap" role="status">
+                    {% for message in messages %}
+                    <p class="alert alert-{{ message.tags }}">{{ message }}</p>
+                    {% endfor %}
+                </div>
+                {% endif %}
+
+                <form class="contact-form" method="post" action="{% url 'home' %}">
+                    {% csrf_token %}
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-name">Full Name</label>
+                            <input type="text" id="booking-name" name="name" placeholder="e.g. Tariq Mehmood" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="booking-phone">Phone Number</label>
+                            <input type="tel" id="booking-phone" name="phone" placeholder="0300-1234567" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-email">Email Address</label>
+                            <input type="email" id="booking-email" name="email" placeholder="you@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="booking-date">Preferred Date</label>
+                            <input type="date" id="booking-date" name="preferred_date">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="booking-package">Package or Rental Item</label>
+                        <select id="booking-package" name="selected_package">
+                            <option value="">-- Choose a package (optional) --</option>
+                            {% for pkg in packages %}
+                            <option value="{{ pkg.name }}">{{ pkg.name }} (Rs. {{ pkg.price }})</option>
+                            {% endfor %}
+                            {% for service in services %}
+                            <option value="{{ service.title }}">{{ service.title }} (Rs. {{ service.price }})</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="booking-message">Message / Group Size</label>
+                        <textarea id="booking-message" name="message" rows="4" placeholder="Number of anglers, rods or boat needed, morning or evening slot..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-amber btn-block">Send Booking Request</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="location" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-eyebrow">Directions</p>
+                    <h2>Find Us on Sutlej River Bank</h2>
+                    <p>Old Bridge Road, near Empress Bridge, Sutlej River Bank, Bahawalpur.</p>
+                </div>
+
+                <div class="map-card">
+                    <iframe
+                        title="Google Map of Sutlej River, Bahawalpur"
+                        src="https://www.google.com/maps?q=Sutlej+River+Bridge,Bahawalpur,Pakistan&output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Sutlej Fishing Rentals</h3>
+                <p>Old Bridge Road, Sutlej River Bank, Bahawalpur, Punjab</p>
+                <p>Safe boats, reliable rods, and quiet wooden cabins by the water.</p>
+            </div>
+
+            <div>
+                <h3>Contact &amp; Hours</h3>
+                <p>Phone: <a href="tel:+923017543210">0301-7543210</a></p>
+                <p>Email: <a href="mailto:bookings@sutlejfishing.pk">bookings@sutlejfishing.pk</a></p>
+                <p>Open Daily: 5:30 AM &ndash; 8:30 PM</p>
+            </div>
+
+            <div>
+                <h3>Connect</h3>
+                <ul class="footer-links">
+                    <li><a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                    <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                    <li><a href="https://www.whatsapp.com" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                    <li><a href="{% url 'admin:index' %}">Staff Admin Panel</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Sutlej Fishing Rentals, Bahawalpur. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
