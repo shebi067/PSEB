@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f2f28"/>
+      <stop offset="45%" stop-color="#1f5349"/>
+      <stop offset="78%" stop-color="#4e7d6c"/>
+      <stop offset="100%" stop-color="#d49a57"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c5f5d"/>
+      <stop offset="45%" stop-color="#163b42"/>
+      <stop offset="100%" stop-color="#0b2024"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="440" fill="url(#sky)"/>
+  <circle cx="960" cy="300" r="88" fill="url(#sun)" opacity="0.88"/>
+  <!-- Distant mountains -->
+  <path d="M0 360 L210 240 L430 330 L680 210 L910 310 L1140 230 L1440 340 L1440 440 L0 440 Z" fill="#183d36" opacity="0.85"/>
+  <path d="M0 390 L180 310 L360 365 L590 295 L820 360 L1080 305 L1310 370 L1440 335 L1440 440 L0 440 Z" fill="#123029"/>
+  <!-- Water -->
+  <rect y="430" width="1440" height="290" fill="url(#water)"/>
+  <!-- Sun reflection -->
+  <ellipse cx="960" cy="455" rx="95" ry="10" fill="#fbbf24" opacity="0.5"/>
+  <ellipse cx="960" cy="485" rx="70" ry="7" fill="#fbbf24" opacity="0.35"/>
+  <ellipse cx="960" cy="515" rx="50" ry="5" fill="#fbbf24" opacity="0.25"/>
+  <ellipse cx="960" cy="545" rx="35" ry="4" fill="#fbbf24" opacity="0.18"/>
+  <!-- Water ripples -->
+  <g stroke="#7fb3ad" stroke-width="2" opacity="0.22">
+    <line x1="80" y1="490" x2="290" y2="490"/>
+    <line x1="420" y1="530" x2="680" y2="530"/>
+    <line x1="1080" y1="505" x2="1320" y2="505"/>
+    <line x1="210" y1="590" x2="540" y2="590"/>
+    <line x1="880" y1="620" x2="1220" y2="620"/>
+  </g>
+  <!-- Cabin & Dock on right shore -->
+  <path d="M1040 430 L1440 400 L1440 465 L1020 455 Z" fill="#0d231d"/>
+  <g transform="translate(1120, 345)">
+    <rect x="18" y="34" width="110" height="58" fill="#3b2618"/>
+    <polygon points="0,38 73,0 146,38" fill="#23160d"/>
+    <rect x="44" y="54" width="24" height="22" rx="2" fill="#fbbf24" opacity="0.9"/>
+    <rect x="82" y="50" width="22" height="42" fill="#1e130c"/>
+  </g>
+  <!-- Pine trees left -->
+  <g fill="#0c261f">
+    <polygon points="60,440 95,290 130,440"/>
+    <polygon points="120,440 165,245 210,440"/>
+    <polygon points="195,440 230,315 265,440"/>
+    <polygon points="1310,435 1350,275 1390,435"/>
+    <polygon points="1370,435 1415,295 1450,435"/>
+  </g>
+  <!-- Fishing boat silhouette -->
+  <g transform="translate(520, 498)">
+    <path d="M0 16 Q75 44 165 14 L152 0 L14 4 Z" fill="#1b120b"/>
+    <!-- Angler -->
+    <circle cx="96" cy="-16" r="7" fill="#0f0b08"/>
+    <path d="M88 -8 L104 -8 L108 10 L84 10 Z" fill="#0f0b08"/>
+    <!-- Fishing rod arc -->
+    <path d="M104 -2 Q165 -58 245 -30" fill="none" stroke="#d49a57" stroke-width="2.5"/>
+    <line x1="245" y1="-30" x2="245" y2="38" stroke="#fde68a" stroke-width="1" opacity="0.7"/>
+  </g>
+</svg>
