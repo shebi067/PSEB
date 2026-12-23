@@ -1,0 +1,130 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sutlej Fishing Rentals</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#hero" class="logo">Sutlej Fishing</a>
+            <div class="nav-links">
+                <a href="#services">Rentals</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+                <a href="#location">Location</a>
+                <a href="{% url 'admin:index' %}">Admin</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <h1>Sutlej Fishing Rentals</h1>
+            <p>Best fishing boats, rods, and riverside cabins in Bahawalpur.</p>
+            <a href="#contact" class="button1">Book Now</a>
+        </section>
+
+        <section id="services" class="services">
+            <h2>Our Rentals</h2>
+            <div class="cards-box">
+                {% for s in services %}
+                <div class="service-card">
+                    <img src="{% static s.image %}" alt="{{ s.title }}">
+                    <div class="card-body">
+                        <h3>{{ s.title }}</h3>
+                        <p>{{ s.description }}</p>
+                        <p class="price">Rs. {{ s.price }}</p>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing">
+            <h2>Rental Packages</h2>
+            <div class="cards-box">
+                {% for p in packages %}
+                <div class="pricing-card">
+                    {% if p.is_popular %}
+                    <span class="popular">Popular</span>
+                    {% endif %}
+                    <h3>{{ p.name }}</h3>
+                    <p class="price">Rs. {{ p.price }}</p>
+                    <ul>
+                        {% for line in p.detail_lines %}
+                        <li>{{ line }}</li>
+                        {% endfor %}
+                    </ul>
+                    <a href="#contact" class="button1">Select Plan</a>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+
+        <section id="reviews" class="reviews">
+            <h2>Customer Reviews</h2>
+            <div class="cards-box">
+                {% for r in reviews %}
+                <div class="review-card">
+                    <h3>{{ r.name }}</h3>
+                    <p>Rating: {{ r.rating }}/5</p>
+                    <p>{{ r.comment }}</p>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Contact &amp; Booking</h2>
+            {% if messages %}
+                {% for message in messages %}
+                <p class="success-msg">{{ message }}</p>
+                {% endfor %}
+            {% endif %}
+            <form class="contact-form" method="post" action="{% url 'home' %}">
+                {% csrf_token %}
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="0300-1234567" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Write your booking message" required></textarea>
+
+                <button type="submit" class="button1">Send Booking</button>
+            </form>
+        </section>
+
+        <section id="location" class="location">
+            <h2>Our Location</h2>
+            <iframe
+                title="Sutlej River Bahawalpur Map"
+                src="https://www.google.com/maps?q=Sutlej+River+Bridge,Bahawalpur,Pakistan&output=embed"
+                width="100%" height="340" loading="lazy"></iframe>
+        </section>
+    </main>
+
+    <footer>
+        <p>Old Bridge Road, Sutlej River Bank, Bahawalpur</p>
+        <p>Phone: 0301-7543210 | Open Daily: 5:30 AM - 8:30 PM</p>
+        <p>
+            <a href="https://www.facebook.com" target="_blank">Facebook</a> |
+            <a href="https://www.instagram.com" target="_blank">Instagram</a> |
+            <a href="https://www.whatsapp.com" target="_blank">WhatsApp</a>
+        </p>
+        <p>&copy; 2026 Sutlej Fishing Rentals</p>
+    </footer>
+</body>
+
+</html>
