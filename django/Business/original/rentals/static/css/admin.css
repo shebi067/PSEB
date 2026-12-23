@@ -1,0 +1,35 @@
+@font-face {
+    font-family: "LimerickSerial";
+    src: url("../fonts/limerick-serial-regular.ttf") format("truetype");
+}
+
+body {
+    font-family: "LimerickSerial", Arial, sans-serif;
+    background-color: #faf6f5;
+}
+
+#header {
+    background-color: #8b1e1e;
+    color: white;
+    border-bottom: 3px solid #d97706;
+}
+
+#site-name a {
+    color: #fef3c7;
+}
+
+div.breadcrumbs {
+    background-color: #5c1212;
+}
+
+.module caption,
+.module h2 {
+    background-color: #8b1e1e;
+    color: white;
+}
+
+.button.default,
+input[type="submit"].default {
+    background-color: #d97706;
+    color: white;
+}
