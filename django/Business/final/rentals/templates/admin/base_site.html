@@ -1,0 +1,22 @@
+{% extends "admin/base.html" %}
+{% load static %}
+
+{% block title %}{% if subtitle %}{{ subtitle }} | {% endif %}{{ title }} | {{ site_title|default:_('Sutlej Fishing Admin') }}{% endblock %}
+
+{% block extrastyle %}
+{{ block.super }}
+<link rel="stylesheet" href="{% static 'css/admin.css' %}">
+{% endblock %}
+
+{% block branding %}
+<div class="brand-wrap">
+    <span class="brand-mark">SF</span>
+    <div id="site-name">
+        <a href="{% url 'admin:index' %}">{{ site_header|default:_('Sutlej Fishing Rentals Admin') }}</a>
+    </div>
+</div>
+{% endblock %}
+
+{% block nav-global %}
+<a href="{% url 'home' %}" class="view-site-pill">View Live Site</a>
+{% endblock %}
