@@ -1,0 +1,6 @@
+Prompts used: "Review the fishing rental landing page CSS for contrast, mobile responsiveness, and semantic HTML."
+Design inspiration: Adapted the deep forest green, lake blue, and warm amber outdoor cabin feel of bookafishingcabin.com with our local Limerick Serial font.
+Changes applied from original: Added CSS variables, sticky navbar, responsive 3/2/1-column Grid, Popular corner badge, visible :focus input states, and database-backed Booking form.
+Django Admin styling: Overrode admin/base_site.html and added admin.css to match the forest green and amber brand theme with list filters and editable booking status.
+Suggestions rejected: Kept Google Maps iframe and static SVG art local with no external JS frameworks so the project stays lightweight and easy to explain.
+CSS concept learned: Using @font-face with Django's static tag loads a local .ttf font reliably on both the landing page and the admin panel.
