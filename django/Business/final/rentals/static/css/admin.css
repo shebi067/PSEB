@@ -1,0 +1,113 @@
+@font-face {
+    font-family: "LimerickSerial";
+    src: url("../fonts/limerick-serial-regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+:root {
+    --primary: #8b1e1e;
+    --secondary: #5c1212;
+    --accent: #d97706;
+    --header-bg: #5c1212;
+    --header-color: #fef3c7;
+    --body-bg: #faf6f5;
+    --link-fg: #8b1e1e;
+    --link-hover-color: #b45309;
+    --button-bg: #8b1e1e;
+    --button-hover-bg: #a32626;
+    --default-button-bg: #d97706;
+    --default-button-hover-bg: #b45309;
+}
+
+body {
+    font-family: "LimerickSerial", "Segoe UI", Arial, sans-serif;
+    background-color: var(--body-bg);
+}
+
+#header {
+    background: linear-gradient(90deg, #4a0e0e 0%, #8b1e1e 65%, #a52a2a 100%);
+    color: #ffffff;
+    border-bottom: 3px solid #d97706;
+    padding: 12px 24px;
+}
+
+.brand-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    background-color: #d97706;
+    color: #4a0e0e;
+    font-weight: 700;
+}
+
+#site-name a:link,
+#site-name a:visited {
+    color: #fef3c7;
+    font-size: 1.15rem;
+}
+
+.view-site-pill {
+    display: inline-block;
+    margin-right: 14px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background-color: #d97706;
+    color: #4a0e0e !important;
+    text-decoration: none;
+    font-size: 0.82rem;
+}
+
+.view-site-pill:hover {
+    background-color: #fbbf24;
+}
+
+div.breadcrumbs {
+    background: #8b1e1e;
+    color: #f8ebe8;
+    padding: 10px 24px;
+}
+
+.module caption,
+.module h2,
+.inline-group h2 {
+    background: #8b1e1e;
+    color: #fef3c7;
+    border-radius: 6px 6px 0 0;
+    padding: 10px 14px;
+}
+
+.module {
+    border: 1px solid #e0d1ce;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(64, 14, 14, 0.06);
+}
+
+.button,
+input[type="submit"],
+input[type="button"],
+.submit-row input {
+    border-radius: 6px;
+}
+
+.button.default,
+input[type="submit"].default {
+    background: #d97706;
+    color: #0f2920;
+}
+
+.button.default:hover,
+input[type="submit"].default:hover {
+    background: #b45309;
+    color: #ffffff;
+}
